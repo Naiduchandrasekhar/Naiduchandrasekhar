@@ -28,14 +28,14 @@ I enjoy transforming complex problems into clean, scalable, and maintainable sol
 
 Currently expanding my expertise into backend engineering to build complete, end-to-end applications.
 
-💡 A little about me
+💡 A LITTLE ABOUT ME
 ⚛️ 5+ years of frontend development experience.
 🚀 Specialized in React.js and JavaScript.
 🟢 Currently exploring Node.js and Express.js.
 🐳 Familiar with Docker and containerization.
 🔗 Interested in scalable application architecture.
 🌱 Always learning and building something new.
-👨‍💻 Developer Profile
+👨‍💻 DEVELOPER PROFILE
 javascript
 const chandraSekhar = {
     experience: "5+ Years",
@@ -77,11 +77,13 @@ const chandraSekhar = {
 
 <a href="https://naiduchandrasekhar.netlify.app/">
 
-<img src="https://img.shields.io/badge/VIEW%20MY%20PORTFOLIO-Visit%20Website-06B6D4?style=for-the-badge&logo=netlify&logoColor=white" alt="Visit Portfolio"/>
+<img src="https://img.shields.io/badge/🚀_VISIT_MY_PORTFOLIO-06B6D4?style=for-the-badge&logo=netlify&logoColor=white" alt="Visit Portfolio"/>
 
 </a>
 
-Explore my professional journey, technical skills, and projects.
+<br/><br/>
+
+Explore my professional journey, technical expertise, and projects.
 
 </div>
 
@@ -91,25 +93,25 @@ Explore my professional journey, technical skills, and projects.
 
 🎨 Frontend Development
 
-<img src="https://skillicons.dev/icons?i=react,javascript,html,css" alt="Frontend Technologies"/>
+<img src="https://skillicons.dev/icons?i=react,javascript,html,css&theme=dark" alt="Frontend Technologies"/>
 
 <br/><br/>
 
 ⚙️ Backend Development
 
-<img src="https://skillicons.dev/icons?i=nodejs,express" alt="Backend Technologies"/>
+<img src="https://skillicons.dev/icons?i=nodejs,express&theme=dark" alt="Backend Technologies"/>
 
 <br/><br/>
 
 🗄️ Database & Storage
 
-<img src="https://skillicons.dev/icons?i=mongodb" alt="Database Technologies"/>
+<img src="https://skillicons.dev/icons?i=mongodb&theme=dark" alt="Database Technologies"/>
 
 <br/><br/>
 
 🐳 DevOps & Development Tools
 
-<img src="https://skillicons.dev/icons?i=docker,git,github,vscode,postman" alt="Development Tools"/>
+<img src="https://skillicons.dev/icons?i=docker,git,github,vscode,postman&theme=dark" alt="Development Tools"/>
 
 </div>
 
@@ -125,17 +127,23 @@ Area	Focus
 
 <div align="center">
 
+🚀 devTinder
+
 <a href="https://github.com/Naiduchandrasekhar/devTinder">
 
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=Naiduchandrasekhar&repo=devTinder&theme=tokyonight&hide_border=true" width="100%" alt="devTinder project card"/>
+<img src="https://img.shields.io/badge/EXPLORE_DEV_TINDER-6366F1?style=for-the-badge&logo=github&logoColor=white" alt="Explore devTinder"/>
 
 </a>
 
 <br/><br/>
 
+A practical project showcasing my journey into backend development.
+
+<br/>
+
 <a href="https://github.com/Naiduchandrasekhar?tab=repositories">
 
-<img src="https://img.shields.io/badge/EXPLORE%20ALL%20PROJECTS-6366F1?style=for-the-badge&logo=github&logoColor=white" alt="Explore projects"/>
+<img src="https://img.shields.io/badge/VIEW_ALL_PROJECTS-06B6D4?style=for-the-badge&logo=github&logoColor=white" alt="View all projects"/>
 
 </a>
 
@@ -145,13 +153,21 @@ Area	Focus
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Naiduchandrasekhar&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&rank_icon=github" alt="GitHub statistics"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Naiduchandrasekhar&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&rank_icon=github" alt="GitHub Statistics"/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Naiduchandrasekhar&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Most used programming languages"/>
+<img width="49%" src="https://streak-stats.demolab.com/?user=Naiduchandrasekhar&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub Contribution Streak"/>
+
+</div>
+
+💻 MY DEVELOPMENT TOOLKIT
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=react,javascript,nodejs,express,mongodb,docker,git,github,vscode,postman&theme=dark" alt="Development Toolkit"/>
 
 <br/><br/>
 
-<img width="75%" src="https://streak-stats.demolab.com/?user=Naiduchandrasekhar&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub contribution streak"/>
+Experienced in Frontend · Growing in Backend · Building for the Future
 
 </div>
 
@@ -167,7 +183,7 @@ Area	Focus
 
 <div align="center">
 
-⚛️ Frontend Expertise	🚀 Backend Growth
+⚛️ FRONTEND EXPERTISE	🚀 BACKEND GROWTH
 React.js	Node.js
 JavaScript	Express.js
 UI Development	REST APIs
@@ -188,9 +204,9 @@ I'm always interested in connecting with developers, discussing technology, shar
 
 <br/><br/>
 
-💡 Experienced in Frontend. Growing in Backend. Building for the Future.
+💡 Think 🧠 Build 💻 Improve 🚀
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&pause=1200&color=22D3EE&center=true&vCenter=true&width=550&lines=Think+%F0%9F%A7%A0+Build+%F0%9F%92%BB+Improve+%F0%9F%9A%80;Never+Stop+Learning!" alt="Animated closing message"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&pause=1200&color=22D3EE&center=true&vCenter=true&width=550&lines=Never+Stop+Learning!;Keep+Building+Amazing+Things!" alt="Animated closing message"/>
 
 <br/><br/>
 
@@ -200,4 +216,4 @@ I'm always interested in connecting with developers, discussing technology, shar
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:312E81,100:09090B&height=120&section=footer" alt="Footer banner"/>
 
-</div>
+</div>****
