@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:09090B,40:312E81,100:06B6D4&text=CHANDRA%20SEKHAR&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=FRONTEND%20ENGINEER%20%7C%20REACT%20SPECIALIST&descAlignY=58&animation=fadeIn" alt="Chandra Sekhar banner"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:09090B,40:312E81,100:06B6D4&text=CHANDRA%20SEKHAR&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=FRONTEND%20ENGINEER%20%7C%20REACT%20NextJS&descAlignY=58&animation=fadeIn" alt="Chandra Sekhar banner"/>
 
 <br/>
 
