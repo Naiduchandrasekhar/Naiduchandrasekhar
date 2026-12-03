@@ -1,5 +1,19 @@
 <div align="center">
 
+🌐 EXPLORE MY PORTFOLIO
+
+<a href="https://naiduchandrasekhar.netlify.app/"> <img src="https://img.shields.io/badge/VISIT%20MY%20PORTFOLIO-00C7B7?style=for-the-badge&logo=netlify&logoColor=white" /> </a>
+
+<br/><br/>
+
+Discover my professional journey, technical expertise, projects, and development experience.
+
+<a href="https://naiduchandrasekhar.netlify.app/"> <img src="https://img.shields.io/badge/🌍-LIVE%20PORTFOLIO-6366F1?style=for-the-badge" /> </a>
+
+</div>
+
+<div align="center">
+
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:09090B,40:312E81,100:06B6D4&text=CHANDRA%20SEKHAR&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=FRONTEND%20ENGINEER%20%7C%20REACT%20SPECIALIST&descAlignY=58&animation=fadeIn" />
 
 <br/>
